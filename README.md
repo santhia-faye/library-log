@@ -104,7 +104,7 @@ The system uses PostgreSQL to store book information and borrowing records.
 
 ## Project Developers
 
-1. **Santhia Faye Perlado**
+1. **Santhia Faye D. Perlado**
 2. **Honey Jane E. Panogaling**
 3. **Rose Lindy Cabilan**
 
