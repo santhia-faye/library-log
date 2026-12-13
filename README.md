@@ -102,8 +102,10 @@ The system uses PostgreSQL to store book information and borrowing records.
 - Never upload your `.env` file or expose your database credentials.
 - The screenshots are stored in the `Screenshots` folder.
 
-## Author
+## Project Developers
 
 **Santhia Faye Perlado**
+**Honey Jane E. Panogaling**
+**Rose Lindy Cabilan**
 
-Information Technology Student
+Information Technology Students
